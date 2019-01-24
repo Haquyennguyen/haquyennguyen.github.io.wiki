@@ -18,4 +18,4 @@ Fanpage: https://www.facebook.com/aolophoian/
 Đặt hàng trực tiếp tại phòng giao dịch:
 
 Quận Sơn Trà: 02 Phạm Cự Lượng – Đà Nẵng. 
-Quận Hải Châu: 48 Nguyễn Hữu Thọ – Đà Nẵn
+Quận Hải Châu: 48 Nguyễn Hữu Thọ – Đà Nẵng
